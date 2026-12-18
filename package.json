@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "description": "Offline catering bookings diary",
-  "scripts": {"android:sync": "cap sync android"},
+  "scripts": {"build": "node scripts/build-web.mjs", "android:sync": "cap sync android"},
   "dependencies": {"@capacitor/android": "^7.4.3", "@capacitor/core": "^7.4.3"},
   "devDependencies": {"@capacitor/cli": "^7.4.3"}
 }
